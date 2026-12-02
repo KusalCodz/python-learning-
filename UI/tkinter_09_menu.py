@@ -7,7 +7,7 @@ root.title("Menu Example")
 root.geometry("400x300")
 
 # Create the menu bar at the top of the window
-menu_bar = tk.Menu(root)``
+menu_bar = tk.Menu(root)
 
 # Create the File menu and add menu items
 file_menu = tk.Menu(menu_bar, tearoff=0)
